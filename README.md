@@ -1,8 +1,8 @@
 # Project Euler — my solutions
 
-![progress](https://img.shields.io/badge/Project%20Euler-104%2F1012-blue)
+![progress](https://img.shields.io/badge/Project%20Euler-104%2F986-blue)
 
-**Progress:** 104/1012 (10.28%)  
+**Progress:** 104/986 (10.55%)  
 `███░░░░░░░░░░░░░░░░░░░░░░░░░░░`
 
 <sub>Bold link = solved • Plain = not yet</sub>
@@ -151,8 +151,8 @@
 <tr><td align="center"><span>891</span></td><td align="center"><span>892</span></td><td align="center"><span>893</span></td><td align="center"><span>894</span></td><td align="center"><span>895</span></td><td align="center"><span>896</span></td><td align="center"><span>897</span></td><td align="center"><span>898</span></td><td align="center"><span>899</span></td><td align="center"><span>900</span></td></tr>
 </tbody></table>
 
-## 901-1000  
-<sub>1/100 solved</sub>
+## 901-986  
+<sub>1/86 solved</sub>
 
 <table><tbody>
 <tr><td align="center"><span>901</span></td><td align="center"><span>902</span></td><td align="center"><span>903</span></td><td align="center"><span>904</span></td><td align="center"><span>905</span></td><td align="center"><span>906</span></td><td align="center"><span>907</span></td><td align="center"><span>908</span></td><td align="center"><span>909</span></td><td align="center"><span>910</span></td></tr>
@@ -163,23 +163,7 @@
 <tr><td align="center"><span>951</span></td><td align="center"><span>952</span></td><td align="center"><span>953</span></td><td align="center"><span>954</span></td><td align="center"><span>955</span></td><td align="center"><span>956</span></td><td align="center"><span>957</span></td><td align="center"><span>958</span></td><td align="center"><span>959</span></td><td align="center"><span>960</span></td></tr>
 <tr><td align="center"><span>961</span></td><td align="center"><span>962</span></td><td align="center"><span>963</span></td><td align="center"><span>964</span></td><td align="center"><span>965</span></td><td align="center"><span>966</span></td><td align="center"><span>967</span></td><td align="center"><span>968</span></td><td align="center"><span>969</span></td><td align="center"><span>970</span></td></tr>
 <tr><td align="center"><span>971</span></td><td align="center"><span>972</span></td><td align="center"><span>973</span></td><td align="center"><span>974</span></td><td align="center"><span>975</span></td><td align="center"><span>976</span></td><td align="center"><span>977</span></td><td align="center"><span>978</span></td><td align="center"><span>979</span></td><td align="center"><span>980</span></td></tr>
-<tr><td align="center"><span>981</span></td><td align="center"><span>982</span></td><td align="center"><span>983</span></td><td align="center"><span>984</span></td><td align="center"><span>985</span></td><td align="center"><a href="901-1000/p986/"><strong>986</strong></a></td><td align="center"><span>987</span></td><td align="center"><span>988</span></td><td align="center"><span>989</span></td><td align="center"><span>990</span></td></tr>
-<tr><td align="center"><span>991</span></td><td align="center"><span>992</span></td><td align="center"><span>993</span></td><td align="center"><span>994</span></td><td align="center"><span>995</span></td><td align="center"><span>996</span></td><td align="center"><span>997</span></td><td align="center"><span>998</span></td><td align="center"><span>999</span></td><td align="center"><span>1000</span></td></tr>
-</tbody></table>
-
-## 1001-1012  
-<sub>0/12 solved</sub>
-
-<table><tbody>
-<tr><td align="center"><span>1001</span></td><td align="center"><span>1002</span></td><td align="center"><span>1003</span></td><td align="center"><span>1004</span></td><td align="center"><span>1005</span></td><td align="center"><span>1006</span></td><td align="center"><span>1007</span></td><td align="center"><span>1008</span></td><td align="center"><span>1009</span></td><td align="center"><span>1010</span></td></tr>
-<tr><td align="center"><span>1011</span></td><td align="center"><span>1012</span></td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
-<tr><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
-<tr><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
-<tr><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
-<tr><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
-<tr><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
-<tr><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
-<tr><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
+<tr><td align="center"><span>981</span></td><td align="center"><span>982</span></td><td align="center"><span>983</span></td><td align="center"><span>984</span></td><td align="center"><span>985</span></td><td align="center"><a href="901-1000/p986/"><strong>986</strong></a></td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
 <tr><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td><td align="center">&nbsp;</td></tr>
 </tbody></table>
 
